@@ -1,0 +1,138 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: #f3f4f6;
+    color: #111827;
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 1rem;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.card h2 {
+    margin-bottom: 1rem;
+    font-size: 1.25rem;
+}
+
+.button-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+button {
+    border: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 999px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    background: #2563eb;
+    color: #ffffff;
+    transition: transform 0.05s ease, box-shadow 0.1s ease, background 0.1s ease;
+}
+
+button:hover {
+    background: #1d4ed8;
+    box-shadow: 0 2px 6px rgba(37, 99, 235, 0.4);
+}
+
+button:active {
+    transform: translateY(1px);
+    box-shadow: none;
+}
+
+.result-box {
+    border-radius: 6px;
+    border: 1px solid #e5e7eb;
+    padding: 0.75rem 1rem;
+    background: #f9fafb;
+    margin-top: 0.75rem;
+}
+
+.result-box.small {
+    margin-top: 0.4rem;
+}
+
+.result-box h3 {
+    margin-bottom: 0.4rem;
+    font-size: 1rem;
+}
+
+.result-content p {
+    margin-bottom: 0.25rem;
+}
+
+.error {
+    color: #b91c1c;
+    font-size: 0.9rem;
+    margin-top: 0.4rem;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Forms */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+}
+
+.form-grid label {
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.form-grid input,
+.form-grid textarea {
+    width: 100%;
+    padding: 0.5rem 0.6rem;
+    border-radius: 4px;
+    border: 1px solid #d1d5db;
+    font: inherit;
+    resize: vertical;
+}
+
+.form-grid input:focus,
+.form-grid textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 1px rgba(37, 99, 235, 0.3);
+}
+
+.form-grid button {
+    justify-self: start;
+    margin-top: 0.5rem;
+}
+
+/* Responsive tweaks */
+
+@media (min-width: 640px) {
+    .form-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
